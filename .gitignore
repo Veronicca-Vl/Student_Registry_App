@@ -9,3 +9,5 @@ yarn-error.log*
 # Environment files (often contain secrets) 
 .env 
 .env.*
+.vs/
+node_modules/
